@@ -1,0 +1,286 @@
+{
+  "schema_version": "1.0",
+  "kind": "master-roadmap",
+  "product": {
+    "id": "jefferies-navigation",
+    "name": "Jefferies Navigation",
+    "repository": "Jefferies-Tube-Solutions/jefferies-navigation"
+  },
+  "governance": {
+    "integration_owner": {
+      "role": "Product owner / existing project integration owner (no OR execution enrollment implied)",
+      "issue": 106
+    },
+    "control_issue": 106,
+    "decision_issue": 106,
+    "principles": [
+      "Product First",
+      "JTS First",
+      "Autonomy First",
+      "Simplicity First",
+      "Proportionate Security",
+      "One Roadmap · One Release Plan · One Integration Owner"
+    ],
+    "execution_policy": {
+      "mode": "sequential",
+      "max_active_workers": 1
+    },
+    "authority_statement": "Planning only. No active release, dispatch, development, merge, CI, deployment or publication authority. Existing repository acceptance and owner controls remain in effect."
+  },
+  "vision": "Modular Home Assistant dashboards with hexagonal controls and responsive floorplans.",
+  "sources": {
+    "governance": "https://github.com/Jefferies-Tube-Solutions/jefferies-navigation/issues/106",
+    "repository": "https://github.com/Jefferies-Tube-Solutions/jefferies-navigation",
+    "baseline": "https://github.com/Jefferies-Tube-Solutions/jefferies-navigation/blob/e3495665a7e3486c4c447e00f1b852c1a70679b5/README.md",
+    "current_release": "https://github.com/Jefferies-Tube-Solutions/jefferies-navigation/releases/tag/v2.0.1",
+    "roadmap": "https://github.com/Jefferies-Tube-Solutions/jefferies-navigation/issues/106",
+    "sequence_update": "https://github.com/Jefferies-Tube-Solutions/jefferies-navigation/issues/106#issuecomment-6364267482",
+    "car": "https://github.com/Jefferies-Tube-Solutions/jefferies-navigation/issues/86",
+    "charger": "https://github.com/Jefferies-Tube-Solutions/jefferies-navigation/issues/126",
+    "guest": "https://github.com/Jefferies-Tube-Solutions/jefferies-navigation/issues/129",
+    "hacs": "https://github.com/Jefferies-Tube-Solutions/jefferies-navigation/issues/92",
+    "favorites": "https://github.com/Jefferies-Tube-Solutions/jefferies-navigation/issues/93",
+    "retention": "https://github.com/Jefferies-Tube-Solutions/jefferies-navigation/issues/83",
+    "template_errors": "https://github.com/Jefferies-Tube-Solutions/jefferies-navigation/issues/181",
+    "renderer": "https://github.com/Jefferies-Tube-Solutions/jefferies-navigation/issues/104",
+    "climate": "https://github.com/Jefferies-Tube-Solutions/jefferies-navigation/issues/87",
+    "charger_original": "https://github.com/Jefferies-Tube-Solutions/jefferies-navigation/issues/105",
+    "release_sonos_light": "https://github.com/Jefferies-Tube-Solutions/jefferies-navigation/releases/tag/v1.7.1",
+    "release_shared_renderer": "https://github.com/Jefferies-Tube-Solutions/jefferies-navigation/releases/tag/v1.8.0",
+    "release_generic_charger": "https://github.com/Jefferies-Tube-Solutions/jefferies-navigation/releases/tag/v1.9.0",
+    "release_generic_climate": "https://github.com/Jefferies-Tube-Solutions/jefferies-navigation/releases/tag/v1.10.0",
+    "release_platform_v2": "https://github.com/Jefferies-Tube-Solutions/jefferies-navigation/releases/tag/v2.0.0"
+  },
+  "generations": [
+    {
+      "id": "released-history",
+      "title": "Published release history"
+    },
+    {
+      "id": "planning",
+      "title": "Product planning"
+    }
+  ],
+  "milestones": [
+    {
+      "id": "sonos-light",
+      "generation_id": "released-history",
+      "title": "Sonos and Light improvements",
+      "objective": "Published historical milestone from the owner roadmap; separate acceptance remains in source issues.",
+      "scope": [
+        "Preserve existing shared renderer, Light graphical baseline, approved history, migration and release records."
+      ],
+      "planned_state": "Deferred",
+      "dependencies": [],
+      "issue_refs": [
+        106,
+        102
+      ],
+      "source_refs": [
+        "roadmap",
+        "release_sonos_light"
+      ],
+      "version": "v1.7.1"
+    },
+    {
+      "id": "shared-renderer",
+      "generation_id": "released-history",
+      "title": "Shared CubePresentation renderer",
+      "objective": "Published historical milestone from the owner roadmap; separate acceptance remains in source issues.",
+      "scope": [
+        "Preserve existing shared renderer, Light graphical baseline, approved history, migration and release records."
+      ],
+      "planned_state": "Deferred",
+      "dependencies": [],
+      "issue_refs": [
+        106,
+        104
+      ],
+      "source_refs": [
+        "roadmap",
+        "release_shared_renderer"
+      ],
+      "version": "v1.8.0"
+    },
+    {
+      "id": "generic-charger",
+      "generation_id": "released-history",
+      "title": "Generic Charger with Easee adapter",
+      "objective": "Published historical milestone from the owner roadmap; separate acceptance remains in source issues.",
+      "scope": [
+        "Preserve existing shared renderer, Light graphical baseline, approved history, migration and release records."
+      ],
+      "planned_state": "Deferred",
+      "dependencies": [],
+      "issue_refs": [
+        106,
+        105
+      ],
+      "source_refs": [
+        "roadmap",
+        "release_generic_charger"
+      ],
+      "version": "v1.9.0"
+    },
+    {
+      "id": "generic-climate",
+      "generation_id": "released-history",
+      "title": "Generic Climate and cross-entity navigation",
+      "objective": "Published historical milestone from the owner roadmap; separate acceptance remains in source issues.",
+      "scope": [
+        "Preserve existing shared renderer, Light graphical baseline, approved history, migration and release records."
+      ],
+      "planned_state": "Deferred",
+      "dependencies": [],
+      "issue_refs": [
+        106,
+        87
+      ],
+      "source_refs": [
+        "roadmap",
+        "release_generic_climate"
+      ],
+      "version": "v1.10.0"
+    },
+    {
+      "id": "platform-v2",
+      "generation_id": "released-history",
+      "title": "Platform consolidation and migration",
+      "objective": "Published historical milestone from the owner roadmap; separate acceptance remains in source issues.",
+      "scope": [
+        "Preserve existing shared renderer, Light graphical baseline, approved history, migration and release records."
+      ],
+      "planned_state": "Deferred",
+      "dependencies": [],
+      "issue_refs": [
+        106,
+        171
+      ],
+      "source_refs": [
+        "roadmap",
+        "release_platform_v2"
+      ],
+      "version": "v2.0.0"
+    },
+    {
+      "id": "published-baseline",
+      "generation_id": "released-history",
+      "title": "Published baseline · v2.0.1",
+      "objective": "Historical published release reference; no current installed-version or acceptance assertion.",
+      "scope": [
+        "Existing published GitHub release. No new development scope."
+      ],
+      "planned_state": "Deferred",
+      "dependencies": [],
+      "issue_refs": [
+        106
+      ],
+      "source_refs": [
+        "current_release",
+        "governance"
+      ],
+      "version": "v2.0.1"
+    },
+    {
+      "id": "generic-car",
+      "generation_id": "planning",
+      "title": "Generic Car",
+      "objective": "One UI with Tesla Custom and Tesla Fleet adapters; subject to owner reconfirmation.",
+      "scope": [
+        "Original roadmap proposed v1.11.0; this is a historical planning label, not a new allocation.",
+        "Reuse cross-entity Climate navigation. Verify both integrations on independent cars and obtain owner approval."
+      ],
+      "planned_state": "Deferred",
+      "dependencies": [
+        "generic-climate"
+      ],
+      "issue_refs": [
+        106,
+        86
+      ],
+      "source_refs": [
+        "roadmap",
+        "sequence_update",
+        "car"
+      ]
+    },
+    {
+      "id": "charger-level-b",
+      "generation_id": "planning",
+      "title": "Charger Level B and guest UX",
+      "objective": "Later Charger detail redesign and explicit guest charging UX.",
+      "scope": [
+        "Preserve tested Charger behavior; use unified native HA EV Charge Manager when available.",
+        "Prior owner plan referenced v1.12.0+; do not allocate a version or alter current charging controls."
+      ],
+      "planned_state": "Deferred",
+      "dependencies": [],
+      "issue_refs": [
+        106,
+        126,
+        129
+      ],
+      "source_refs": [
+        "sequence_update",
+        "charger",
+        "guest"
+      ]
+    },
+    {
+      "id": "hacs-marketplace",
+      "generation_id": "planning",
+      "title": "HACS / Marketplace readiness",
+      "objective": "Independent packaging and distribution track.",
+      "scope": [
+        "Preserve existing catalog submission and external approval requirements; do not submit or change repository settings."
+      ],
+      "planned_state": "Deferred",
+      "dependencies": [],
+      "issue_refs": [
+        106,
+        92
+      ],
+      "source_refs": [
+        "roadmap",
+        "hacs"
+      ]
+    },
+    {
+      "id": "release-retention",
+      "generation_id": "planning",
+      "title": "Release retention safety",
+      "objective": "Historical independent operations track; remain disabled pending explicit approval.",
+      "scope": [
+        "Audit/dry-run only; no destructive cleanup, changes to retention, refs, tags, branches or commits."
+      ],
+      "planned_state": "Deferred",
+      "dependencies": [],
+      "issue_refs": [
+        106,
+        83
+      ],
+      "source_refs": [
+        "roadmap",
+        "retention"
+      ]
+    }
+  ],
+  "milestone_order": [
+    "sonos-light",
+    "shared-renderer",
+    "generic-charger",
+    "generic-climate",
+    "platform-v2",
+    "published-baseline",
+    "generic-car",
+    "charger-level-b",
+    "hacs-marketplace",
+    "release-retention"
+  ],
+  "active_release": null,
+  "constraints": [
+    "Do not infer a future release version, actual installation, progress or acceptance from planning data.",
+    "Risk-based targeted validation, evidence reuse and required wider release qualification remain separate. No extra hosted compute or automatic dispatch.",
+    "Previous roadmap issue #106 and all existing work/evidence remain intact. Historical planning sequence is preserved; no current release allocated; obsolete/open issues must be reconciled before activation. Stable merge/publication requires explicit owner approval; real HA acceptance is separate."
+  ]
+}
