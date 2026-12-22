@@ -1,3 +1,12 @@
+# JTS roadmap format adoption (planning only)
+
+Branch: `roadmap/jts-standard-v1-20261222`. Base: `e3495665a7e3486c4c447e00f1b852c1a70679b5`.
+Checkpoint: **Prepare JTS Roadmap Standard v1.0 planning snapshot**.
+
+New master-only roadmap has no active release or execution queue. Local Draft 2020-12 schema and master-only reference/order checks passed. No runtime, release, HA, branding, workflow or product scope changes; no product tests dispatched. Shared OR reader compatibility and coordinated adoption remain to be verified before merge. Existing checkpoints below are preserved.
+
+---
+
 # Slot 0 controls in collapsible Navigation Hubs
 
 Branch: `fix/expanded-primary-control`. Candidate: `v2.0.1-beta.1`, based on
